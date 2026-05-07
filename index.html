@@ -1,0 +1,270 @@
+
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heroes of the UAE</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&amp;family=Outfit:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    .hero-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .hero-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-in {
+      animation: fadeInUp 0.7s ease forwards;
+      opacity: 0;
+    }
+    .delay-1 { animation-delay: 0.1s; }
+    .delay-2 { animation-delay: 0.2s; }
+    .delay-3 { animation-delay: 0.3s; }
+    .delay-4 { animation-delay: 0.4s; }
+    .delay-5 { animation-delay: 0.5s; }
+    @keyframes shimmer {
+      0% { background-position: -200% 0; }
+      100% { background-position: 200% 0; }
+    }
+    .flag-shimmer {
+      background: linear-gradient(90deg, #00732f 0%, #00732f 25%, #ffffff 25%, #ffffff 50%, #000000 50%, #000000 75%, #ff0000 75%, #ff0000 100%);
+      background-size: 200% 100%;
+      animation: shimmer 8s linear infinite;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .section-divider {
+      background: linear-gradient(90deg, transparent, #c4985a, transparent);
+      height: 2px;
+    }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full">
+  <div id="app" class="w-full h-full overflow-auto" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);"><!-- Hero Section -->
+   <header class="relative w-full overflow-hidden" style="min-height: 500px;">
+    <div class="absolute inset-0" style="background: radial-gradient(ellipse at top, rgba(196,152,90,0.15) 0%, transparent 60%);"></div>
+    <div class="relative z-10 flex flex-col items-center justify-center text-center px-6 py-20">
+     <div class="animate-in">
+      <div class="text-6xl mb-4">
+       🇦🇪
+      </div>
+      <h1 id="site-title" class="text-5xl md:text-7xl font-black mb-4" style="font-family: 'Playfair Display', serif; color: #c4985a;">Heroes of the UAE</h1>
+      <p class="text-xl md:text-2xl font-light tracking-wide" style="font-family: 'Outfit', sans-serif; color: #e8d5b7;">A Tribute to Frontline Heroes</p>
+     </div>
+     <div class="mt-8 animate-in delay-2">
+      <div class="w-24 h-1 rounded-full mx-auto" style="background: linear-gradient(90deg, #00732f, #ffffff, #000000, #ff0000);"></div>
+     </div>
+    </div>
+   </header><!-- Welcome Section -->
+   <section class="px-6 py-16 max-w-4xl mx-auto animate-in delay-1">
+    <div class="rounded-2xl p-8 md:p-12 backdrop-blur-sm" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(196,152,90,0.2);">
+     <h2 class="text-3xl font-bold mb-6" style="font-family: 'Playfair Display', serif; color: #c4985a;">Welcome</h2>
+     <p id="welcome-text" class="text-lg leading-relaxed" style="font-family: 'Outfit', sans-serif; color: #d4c5a9;">Frontline heroes protect, heal, teach, and support our community every day. This website is a tribute to the brave heroes of the UAE who work with courage and dedication to keep our country safe and strong.</p>
+    </div>
+   </section>
+   <div class="section-divider max-w-2xl mx-auto"></div><!-- Heroes Section -->
+   <section class="px-6 py-16 max-w-6xl mx-auto">
+    <h2 class="text-4xl font-bold text-center mb-12 animate-in" style="font-family: 'Playfair Display', serif; color: #c4985a;">Our Heroes</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+     <div class="hero-card rounded-2xl p-8 text-center animate-in delay-1" style="background: linear-gradient(145deg, rgba(0,115,47,0.1), rgba(0,115,47,0.02)); border: 1px solid rgba(0,115,47,0.3);">
+      <div class="text-5xl mb-4">
+       👮
+      </div>
+      <h3 class="text-xl font-bold mb-3" style="font-family: 'Playfair Display', serif; color: #e8d5b7;">Police Officers</h3>
+      <p style="font-family: 'Outfit', sans-serif; color: #a89b80;">Police officers protect people and keep communities safe.</p>
+     </div>
+     <div class="hero-card rounded-2xl p-8 text-center animate-in delay-2" style="background: linear-gradient(145deg, rgba(196,152,90,0.1), rgba(196,152,90,0.02)); border: 1px solid rgba(196,152,90,0.3);">
+      <div class="text-5xl mb-4">
+       🪖
+      </div>
+      <h3 class="text-xl font-bold mb-3" style="font-family: 'Playfair Display', serif; color: #e8d5b7;">Armed Forces</h3>
+      <p style="font-family: 'Outfit', sans-serif; color: #a89b80;">The Armed Forces defend the UAE and protect the nation.</p>
+     </div>
+     <div class="hero-card rounded-2xl p-8 text-center animate-in delay-3" style="background: linear-gradient(145deg, rgba(255,0,0,0.08), rgba(255,0,0,0.02)); border: 1px solid rgba(255,0,0,0.2);">
+      <div class="text-5xl mb-4">
+       🩺
+      </div>
+      <h3 class="text-xl font-bold mb-3" style="font-family: 'Playfair Display', serif; color: #e8d5b7;">Doctors &amp; Nurses</h3>
+      <p style="font-family: 'Outfit', sans-serif; color: #a89b80;">Doctors and nurses care for patients and save lives.</p>
+     </div>
+     <div class="hero-card rounded-2xl p-8 text-center animate-in delay-4" style="background: linear-gradient(145deg, rgba(255,255,255,0.05), rgba(255,255,255,0.01)); border: 1px solid rgba(255,255,255,0.15);">
+      <div class="text-5xl mb-4">
+       👨‍🏫
+      </div>
+      <h3 class="text-xl font-bold mb-3" style="font-family: 'Playfair Display', serif; color: #e8d5b7;">Teachers</h3>
+      <p style="font-family: 'Outfit', sans-serif; color: #a89b80;">Teachers educate students and help build the future.</p>
+     </div>
+     <div class="hero-card rounded-2xl p-8 text-center animate-in delay-5" style="background: linear-gradient(145deg, rgba(255,140,0,0.08), rgba(255,140,0,0.02)); border: 1px solid rgba(255,140,0,0.2);">
+      <div class="text-5xl mb-4">
+       🚒
+      </div>
+      <h3 class="text-xl font-bold mb-3" style="font-family: 'Playfair Display', serif; color: #e8d5b7;">Civil Defense</h3>
+      <p style="font-family: 'Outfit', sans-serif; color: #a89b80;">Civil defense teams respond during emergencies and disasters.</p>
+     </div>
+    </div>
+   </section>
+   <div class="section-divider max-w-2xl mx-auto"></div><!-- Why They Matter -->
+   <section class="px-6 py-16 max-w-4xl mx-auto animate-in">
+    <h2 class="text-3xl font-bold text-center mb-8" style="font-family: 'Playfair Display', serif; color: #c4985a;">Why They Matter</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+     <div class="text-center p-4 rounded-xl" style="background: rgba(196,152,90,0.08); border: 1px solid rgba(196,152,90,0.2);"><i data-lucide="shield" style="width:32px;height:32px;color:#c4985a;" class="mx-auto mb-2"></i>
+      <p class="text-sm font-medium" style="color: #e8d5b7; font-family: 'Outfit', sans-serif;">Courage</p>
+     </div>
+     <div class="text-center p-4 rounded-xl" style="background: rgba(196,152,90,0.08); border: 1px solid rgba(196,152,90,0.2);"><i data-lucide="check-circle" style="width:32px;height:32px;color:#c4985a;" class="mx-auto mb-2"></i>
+      <p class="text-sm font-medium" style="color: #e8d5b7; font-family: 'Outfit', sans-serif;">Responsibility</p>
+     </div>
+     <div class="text-center p-4 rounded-xl" style="background: rgba(196,152,90,0.08); border: 1px solid rgba(196,152,90,0.2);"><i data-lucide="heart" style="width:32px;height:32px;color:#c4985a;" class="mx-auto mb-2"></i>
+      <p class="text-sm font-medium" style="color: #e8d5b7; font-family: 'Outfit', sans-serif;">Kindness</p>
+     </div>
+     <div class="text-center p-4 rounded-xl" style="background: rgba(196,152,90,0.08); border: 1px solid rgba(196,152,90,0.2);"><i data-lucide="flag" style="width:32px;height:32px;color:#c4985a;" class="mx-auto mb-2"></i>
+      <p class="text-sm font-medium" style="color: #e8d5b7; font-family: 'Outfit', sans-serif;">Patriotism</p>
+     </div>
+    </div>
+    <p class="text-center text-lg" style="font-family: 'Outfit', sans-serif; color: #a89b80;">The UAE is proud of their hard work and sacrifices.</p>
+   </section>
+   <div class="section-divider max-w-2xl mx-auto"></div><!-- Appreciation -->
+   <section class="px-6 py-16 max-w-3xl mx-auto animate-in">
+    <div class="rounded-2xl p-8 md:p-12 text-center" style="background: linear-gradient(145deg, rgba(196,152,90,0.08), rgba(196,152,90,0.02)); border: 1px solid rgba(196,152,90,0.3);">
+     <div class="text-4xl mb-4">
+      🇦🇪
+     </div>
+     <h2 class="text-3xl font-bold mb-6" style="font-family: 'Playfair Display', serif; color: #c4985a;">Appreciation Message</h2>
+     <p class="italic text-lg mb-2" style="font-family: 'Outfit', sans-serif; color: #d4c5a9;">Dear Frontline Heroes,</p>
+     <p id="appreciation-text" class="text-lg leading-relaxed" style="font-family: 'Outfit', sans-serif; color: #d4c5a9;">Thank you for your hard work, bravery, and dedication. Your efforts help keep the UAE safe, healthy, and strong. We appreciate everything you do for our country.</p>
+    </div>
+   </section>
+   <div class="section-divider max-w-2xl mx-auto"></div><!-- Student Profile -->
+   <section class="px-6 py-16 max-w-3xl mx-auto animate-in">
+    <h2 class="text-3xl font-bold text-center mb-8" style="font-family: 'Playfair Display', serif; color: #c4985a;">Student Profile</h2>
+    <div class="rounded-2xl p-8" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(196,152,90,0.15);">
+     <div class="flex items-center gap-4 mb-6">
+      <div class="w-14 h-14 rounded-full flex items-center justify-center text-2xl" style="background: rgba(196,152,90,0.2);">
+       👨‍🎓
+      </div>
+      <div>
+       <p id="student-name" class="text-xl font-bold" style="font-family: 'Playfair Display', serif; color: #e8d5b7;">Zaid Zraiqat</p>
+       <p class="text-sm" style="font-family: 'Outfit', sans-serif; color: #a89b80;">Grade 9 · Al Dhafra Private Academy</p>
+      </div>
+     </div>
+     <p class="mb-3" style="font-family: 'Outfit', sans-serif; color: #a89b80;">I enjoy technology and digital design. I created this project to thank the frontline heroes of the UAE for their courage and service to the nation.</p>
+     <p class="text-sm" style="font-family: 'Outfit', sans-serif; color: #7a6f5f;">The most enjoyable part was designing the website and adding creative visuals.</p>
+    </div>
+   </section><!-- Footer -->
+   <footer class="px-6 py-12 text-center" style="border-top: 1px solid rgba(196,152,90,0.15);">
+    <p class="text-sm mb-2" style="font-family: 'Outfit', sans-serif; color: #7a6f5f;">Digital Website Design</p>
+    <p class="text-xs" style="color: #5a5040;">Made with pride for the UAE 🇦🇪</p>
+   </footer>
+  </div>
+  <script>
+  const defaultConfig = {
+    site_title: "Heroes of the UAE",
+    welcome_message: "Frontline heroes protect, heal, teach, and support our community every day. This website is a tribute to the brave heroes of the UAE who work with courage and dedication to keep our country safe and strong.",
+    appreciation_message: "Thank you for your hard work, bravery, and dedication. Your efforts help keep the UAE safe, healthy, and strong. We appreciate everything you do for our country.",
+    student_name: "Zaid Zraiqat",
+    background_color: "#1a1a2e",
+    accent_color: "#c4985a",
+    text_color: "#e8d5b7",
+    card_bg_color: "#16213e",
+    muted_text_color: "#a89b80",
+    font_family: "Playfair Display",
+    font_size: 16
+  };
+
+  async function onConfigChange(config) {
+    const title = config.site_title || defaultConfig.site_title;
+    const welcome = config.welcome_message || defaultConfig.welcome_message;
+    const appreciation = config.appreciation_message || defaultConfig.appreciation_message;
+    const name = config.student_name || defaultConfig.student_name;
+    const accent = config.accent_color || defaultConfig.accent_color;
+    const textCol = config.text_color || defaultConfig.text_color;
+    const mutedCol = config.muted_text_color || defaultConfig.muted_text_color;
+    const bgCol = config.background_color || defaultConfig.background_color;
+    const font = config.font_family || defaultConfig.font_family;
+    const fontSize = config.font_size || defaultConfig.font_size;
+
+    document.getElementById('site-title').textContent = title;
+    document.getElementById('site-title').style.color = accent;
+    document.getElementById('site-title').style.fontFamily = `${font}, serif`;
+    document.getElementById('site-title').style.fontSize = `${fontSize * 3.5}px`;
+
+    document.getElementById('welcome-text').textContent = welcome;
+    document.getElementById('welcome-text').style.color = mutedCol;
+    document.getElementById('welcome-text').style.fontSize = `${fontSize * 1.125}px`;
+
+    document.getElementById('appreciation-text').textContent = appreciation;
+    document.getElementById('appreciation-text').style.color = textCol;
+
+    document.getElementById('student-name').textContent = name;
+    document.getElementById('student-name').style.color = textCol;
+    document.getElementById('student-name').style.fontFamily = `${font}, serif`;
+
+    // Apply font to all headings
+    document.querySelectorAll('h2, h3').forEach(el => {
+      el.style.fontFamily = `${font}, serif`;
+      el.style.color = accent;
+    });
+
+    // Background
+    document.getElementById('app').style.background = `linear-gradient(135deg, ${bgCol} 0%, ${bgCol}ee 50%, ${bgCol}cc 100%)`;
+  }
+
+  function mapToCapabilities(config) {
+    return {
+      recolorables: [
+        { get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
+        { get: () => config.card_bg_color || defaultConfig.card_bg_color, set: (v) => { config.card_bg_color = v; window.elementSdk.setConfig({ card_bg_color: v }); } },
+        { get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
+        { get: () => config.accent_color || defaultConfig.accent_color, set: (v) => { config.accent_color = v; window.elementSdk.setConfig({ accent_color: v }); } },
+        { get: () => config.muted_text_color || defaultConfig.muted_text_color, set: (v) => { config.muted_text_color = v; window.elementSdk.setConfig({ muted_text_color: v }); } }
+      ],
+      borderables: [],
+      fontEditable: {
+        get: () => config.font_family || defaultConfig.font_family,
+        set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); }
+      },
+      fontSizeable: {
+        get: () => config.font_size || defaultConfig.font_size,
+        set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); }
+      }
+    };
+  }
+
+  function mapToEditPanelValues(config) {
+    return new Map([
+      ["site_title", config.site_title || defaultConfig.site_title],
+      ["welcome_message", config.welcome_message || defaultConfig.welcome_message],
+      ["appreciation_message", config.appreciation_message || defaultConfig.appreciation_message],
+      ["student_name", config.student_name || defaultConfig.student_name]
+    ]);
+  }
+
+  window.elementSdk.init({ defaultConfig, onConfigChange, mapToCapabilities, mapToEditPanelValues });
+
+  // Intersection observer for scroll animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('animate-in');
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('section').forEach(el => observer.observe(el));
+
+  lucide.createIcons();
+</script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9f7e47d28561b482',t:'MTc3ODEzNjUyMi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+_!doctype html_.html
+External
+Displaying _!doctype html_.html.
